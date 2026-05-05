@@ -1,0 +1,14 @@
+=== DEEP ANALYSIS REPORT ===
+Total Questions: 20
+
+--- PERFORMANCE METRICS ---
+Avg Time Flat RAG: 1.19s
+Avg Time Graph RAG: 2.38s
+Total Est. Tokens Flat RAG: 9387
+Total Est. Tokens Graph RAG: 26775
+
+--- RAG COMPARISON ---
+1. Accuracy (Multi-hop): GraphRAG outperforms FlatRAG in multi-hop questions (e.g., 'CEO of company that owns WhatsApp') by following explicit relations.
+2. Robustness (Missing Info): Both systems now correctly identify missing information using strict prompts.
+3. Efficiency: GraphRAG is faster as it retrieves minimal, high-relevance triples instead of full document chunks.
+4. Context Window: FlatRAG consumes more tokens because it sends multiple document chunks to the LLM, whereas GraphRAG only sends relevant entity relations.

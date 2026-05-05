@@ -1,0 +1,1777 @@
+[
+    [
+        "Apple Inc.",
+        "IS_TYPE_OF",
+        "American multinational technology company"
+    ],
+    [
+        "Apple Inc.",
+        "HEADQUARTERED_IN",
+        "Cupertino, California"
+    ],
+    [
+        "Apple Inc.",
+        "FOUNDED_BY",
+        "Steve Jobs"
+    ],
+    [
+        "Apple Inc.",
+        "FOUNDED_BY",
+        "Steve Wozniak"
+    ],
+    [
+        "Apple Inc.",
+        "FOUNDED_BY",
+        "Ronald Wayne"
+    ],
+    [
+        "Apple Inc.",
+        "FOUNDED_IN",
+        "1976"
+    ],
+    [
+        "Apple Inc.",
+        "FIRST_PRODUCT",
+        "Apple I personal computer"
+    ],
+    [
+        "Apple Inc.",
+        "KNOWN_FOR",
+        "iPhone smartphone line"
+    ],
+    [
+        "iPhone smartphone line",
+        "REVOLUTIONIZED",
+        "mobile industry"
+    ],
+    [
+        "Apple Inc.",
+        "MANUFACTURES",
+        "Mac computers"
+    ],
+    [
+        "Apple Inc.",
+        "MANUFACTURES",
+        "iPad tablets"
+    ],
+    [
+        "Tim Cook",
+        "IS_CURRENT_CEO_OF",
+        "Apple Inc."
+    ],
+    [
+        "Tim Cook",
+        "SUCCEEDED",
+        "Steve Jobs"
+    ],
+    [
+        "Tim Cook",
+        "SUCCEEDED_IN",
+        "2011"
+    ],
+    [
+        "Apple Inc.",
+        "OPERATES",
+        "Apple Stores worldwide"
+    ],
+    [
+        "Apple Inc.",
+        "DEVELOPED",
+        "iOS operating system"
+    ],
+    [
+        "iOS operating system",
+        "FOR",
+        "mobile devices"
+    ],
+    [
+        "Apple Inc.",
+        "BECAME",
+        "first publicly traded U.S. company"
+    ],
+    [
+        "Apple Inc.",
+        "REACHED",
+        "$1 trillion market cap"
+    ],
+    [
+        "Microsoft Corporation",
+        "BASED_IN",
+        "Redmond, Washington"
+    ],
+    [
+        "Microsoft Corporation",
+        "FOUNDED_BY",
+        "Bill Gates"
+    ],
+    [
+        "Microsoft Corporation",
+        "FOUNDED_BY",
+        "Paul Allen"
+    ],
+    [
+        "Microsoft Corporation",
+        "FOUNDED_IN",
+        "1975"
+    ],
+    [
+        "Microsoft Corporation",
+        "HAS_PRODUCT",
+        "Windows operating system family"
+    ],
+    [
+        "Microsoft Corporation",
+        "IS_LEADER_IN",
+        "cloud computing"
+    ],
+    [
+        "Microsoft Corporation",
+        "HAS_PLATFORM",
+        "Azure"
+    ],
+    [
+        "Satya Nadella",
+        "SERVES_AS_CEO_OF",
+        "Microsoft Corporation"
+    ],
+    [
+        "Satya Nadella",
+        "HAS_SINCE",
+        "2014"
+    ],
+    [
+        "Microsoft Corporation",
+        "HAS_SUITE_OF_SOFTWARE",
+        "Microsoft 365"
+    ],
+    [
+        "Microsoft 365",
+        "INCLUDES_PRODUCT",
+        "Word"
+    ],
+    [
+        "Microsoft 365",
+        "INCLUDES_PRODUCT",
+        "Excel"
+    ],
+    [
+        "Microsoft Corporation",
+        "ACQUIRED",
+        "LinkedIn"
+    ],
+    [
+        "LinkedIn",
+        "ACQUIRED_IN",
+        "2016"
+    ],
+    [
+        "Microsoft Corporation",
+        "OWNS",
+        "Xbox brand"
+    ],
+    [
+        "Xbox brand",
+        "IS_PLAYER_IN",
+        "video game industry"
+    ],
+    [
+        "Microsoft Corporation",
+        "DEVELOPED",
+        "Surface line of personal computing devices"
+    ],
+    [
+        "Microsoft Corporation",
+        "IS_INVESTING_IN",
+        "artificial intelligence"
+    ],
+    [
+        "Microsoft Corporation",
+        "HAS_PARTNERSHIP_WITH",
+        "OpenAI"
+    ],
+    [
+        "Google LLC",
+        "IS",
+        "American multinational technology company"
+    ],
+    [
+        "Google LLC",
+        "FOUNDED_BY",
+        "Larry Page"
+    ],
+    [
+        "Google LLC",
+        "FOUNDED_BY",
+        "Sergey Brin"
+    ],
+    [
+        "Google LLC",
+        "FOUNDED_IN",
+        "1998"
+    ],
+    [
+        "Google LLC",
+        "SUBSIDIARY_OF",
+        "Alphabet Inc."
+    ],
+    [
+        "Google LLC",
+        "HEADQUARTERED_IN",
+        "Mountain View, California"
+    ],
+    [
+        "Google LLC",
+        "DEVELOPED",
+        "Android mobile operating system"
+    ],
+    [
+        "Google LLC",
+        "ACQUIRED",
+        "YouTube"
+    ],
+    [
+        "YouTube",
+        "ACQUIRED_IN",
+        "2006"
+    ],
+    [
+        "Google LLC",
+        "CEO",
+        "Sundar Pichai"
+    ],
+    [
+        "Alphabet Inc.",
+        "CEO",
+        "Sundar Pichai"
+    ],
+    [
+        "Google LLC",
+        "PROVIDES",
+        "enterprise-grade cloud computing services"
+    ],
+    [
+        "Google LLC",
+        "IS_PIONEER_IN",
+        "artificial intelligence research"
+    ],
+    [
+        "Google LLC",
+        "HAS_DIVISION",
+        "DeepMind"
+    ],
+    [
+        "DeepMind",
+        "IS_PART_OF",
+        "Google LLC"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "FOUNDED_BY",
+        "Jeff Bezos"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "FOUNDED_IN",
+        "1994"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "HEADQUARTERED_IN",
+        "Bellevue, Washington"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "STARTED_AS",
+        "online marketplace for books"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "IS",
+        "world's largest online retailer and marketplace"
+    ],
+    [
+        "Amazon Web Services",
+        "IS_A",
+        "provider of cloud computing platforms"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "HEADQUARTERED_IN",
+        "Seattle, Washington"
+    ],
+    [
+        "Andy Jassy",
+        "BECAME_CEO_OF",
+        "Amazon.com, Inc."
+    ],
+    [
+        "Andy Jassy",
+        "BECAME_CEO_IN",
+        "2021"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "PRODUCES",
+        "consumer electronics"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "PRODUCES",
+        "Kindle e-reader"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "PRODUCES",
+        "Echo speakers"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "ACQUIRED",
+        "Whole Foods Market"
+    ],
+    [
+        "Whole Foods Market",
+        "ACQUIRED_IN",
+        "2017"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "HAS",
+        "subscription service"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "PROVIDES",
+        "streaming benefits"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "PROVIDES",
+        "shipping benefits"
+    ],
+    [
+        "Amazon.com, Inc.",
+        "HAS",
+        "Amazon Prime"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "FORMERLY_KNOWN_AS",
+        "Facebook, Inc."
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "FOUNDED_BY",
+        "Mark Zuckerberg"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "FOUNDED_BY",
+        "Mark Zuckerberg's college roommates"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "FOUNDED_IN",
+        "2004"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "HEADQUARTERED_IN",
+        "Menlo Park, California"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "OWNS",
+        "Facebook"
+    ],
+    [
+        "Facebook",
+        "IS_ONE_OF",
+        "the world's largest social networks"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "ACQUIRED",
+        "Instagram"
+    ],
+    [
+        "Instagram",
+        "ACQUIRED_IN",
+        "2012"
+    ],
+    [
+        "Instagram",
+        "ACQUIRED_FOR",
+        "$1 billion"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "ACQUIRED",
+        "WhatsApp"
+    ],
+    [
+        "WhatsApp",
+        "ACQUIRED_IN",
+        "2014"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "FOCUSED_ON",
+        "building the 'metaverse'"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "HAS_FOCUS",
+        "virtual reality"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "OWNS",
+        "Reality Labs"
+    ],
+    [
+        "Reality Labs",
+        "DEVELOPS",
+        "Oculus VR headsets"
+    ],
+    [
+        "Mark Zuckerberg",
+        "SERVES_AS",
+        "Chairman and CEO of Meta"
+    ],
+    [
+        "Meta Platforms, Inc.",
+        "HAS_PRIMARY_SOURCE_OF_REVENUE",
+        "online advertising"
+    ],
+    [
+        "NVIDIA Corporation",
+        "IS",
+        "American multinational technology company"
+    ],
+    [
+        "NVIDIA Corporation",
+        "FOUNDED_BY",
+        "Jensen Huang"
+    ],
+    [
+        "NVIDIA Corporation",
+        "FOUNDED_BY",
+        "Chris Malachowsky"
+    ],
+    [
+        "NVIDIA Corporation",
+        "FOUNDED_BY",
+        "Curtis Priem"
+    ],
+    [
+        "NVIDIA Corporation",
+        "FOUNDED_IN",
+        "1993"
+    ],
+    [
+        "NVIDIA Corporation",
+        "HEADQUARTERED_IN",
+        "Santa Clara, California"
+    ],
+    [
+        "NVIDIA Corporation",
+        "INVENTED",
+        "Graphics Processing Unit (GPU)"
+    ],
+    [
+        "Graphics Processing Unit (GPU)",
+        "INVENTED_IN",
+        "1999"
+    ],
+    [
+        "NVIDIA Corporation",
+        "HAS_PRODUCT",
+        "GeForce line of GPUs"
+    ],
+    [
+        "GeForce line of GPUs",
+        "IS_POPULAR_WITH",
+        "gamers"
+    ],
+    [
+        "NVIDIA Corporation",
+        "IS",
+        "global leader in artificial intelligence hardware and software"
+    ],
+    [
+        "Jensen Huang",
+        "HAS_POSITION",
+        "CEO"
+    ],
+    [
+        "Jensen Huang",
+        "HAS_POSITION_SINCE",
+        "company's inception"
+    ],
+    [
+        "NVIDIA Corporation",
+        "HAS_PLATFORM",
+        "CUDA platform"
+    ],
+    [
+        "CUDA platform",
+        "IS_USED_FOR",
+        "general-purpose GPU computing"
+    ],
+    [
+        "NVIDIA Corporation",
+        "PROVIDES",
+        "critical hardware"
+    ],
+    [
+        "NVIDIA Corporation",
+        "PROVIDES_FOR",
+        "data centers"
+    ],
+    [
+        "NVIDIA Corporation",
+        "PROVIDES_FOR",
+        "high-performance computing"
+    ],
+    [
+        "NVIDIA Corporation",
+        "IS_EXPANDING_INTO",
+        "automotive market"
+    ],
+    [
+        "automotive market",
+        "HAS_TECHNOLOGY",
+        "autonomous driving technology"
+    ],
+    [
+        "Tesla, Inc.",
+        "IS",
+        "American automotive and clean energy company"
+    ],
+    [
+        "Tesla, Inc.",
+        "FOUNDED_BY",
+        "Martin Eberhard"
+    ],
+    [
+        "Tesla, Inc.",
+        "FOUNDED_BY",
+        "Marc Tarpenning"
+    ],
+    [
+        "Tesla, Inc.",
+        "FOUNDED_IN",
+        "2003"
+    ],
+    [
+        "Elon Musk",
+        "JOINED",
+        "Tesla, Inc."
+    ],
+    [
+        "Elon Musk",
+        "IS",
+        "CEO of Tesla, Inc."
+    ],
+    [
+        "Tesla, Inc.",
+        "HEADQUARTERED_IN",
+        "Austin, Texas"
+    ],
+    [
+        "Tesla, Inc.",
+        "MOVED_FROM",
+        "California"
+    ],
+    [
+        "Tesla, Inc.",
+        "FIRST_CAR",
+        "Tesla Roadster"
+    ],
+    [
+        "Tesla Roadster",
+        "RELEASED_IN",
+        "2008"
+    ],
+    [
+        "Tesla, Inc.",
+        "BEST_SELLING_MODEL",
+        "Model 3"
+    ],
+    [
+        "Model 3",
+        "IS",
+        "world's best-selling electric car model"
+    ],
+    [
+        "Tesla, Inc.",
+        "MANUFACTURES",
+        "battery energy storage systems"
+    ],
+    [
+        "Tesla, Inc.",
+        "INCLUDES",
+        "Powerwall"
+    ],
+    [
+        "Tesla, Inc.",
+        "OWNS",
+        "Supercharger network"
+    ],
+    [
+        "Supercharger network",
+        "IS",
+        "network of fast-charging stations"
+    ],
+    [
+        "Tesla, Inc.",
+        "DEVELOPING",
+        "Full Self-Driving (FSD) software"
+    ],
+    [
+        "Full Self-Driving (FSD) software",
+        "IS",
+        "software for Tesla vehicles"
+    ],
+    [
+        "Tesla, Inc.",
+        "PRODUCES",
+        "batteries"
+    ],
+    [
+        "Tesla, Inc.",
+        "PRODUCES",
+        "vehicles"
+    ],
+    [
+        "Tesla, Inc.",
+        "PRODUCES_AT",
+        "Gigafactories"
+    ],
+    [
+        "Gigafactories",
+        "PRODUCE",
+        "batteries and vehicles"
+    ],
+    [
+        "Gigafactories",
+        "PRODUCE_AT_SCALE",
+        "massive scale"
+    ],
+    [
+        "Netflix, Inc.",
+        "IS_A",
+        "media and streaming service provider"
+    ],
+    [
+        "Netflix, Inc.",
+        "FOUNDED_BY",
+        "Reed Hastings"
+    ],
+    [
+        "Netflix, Inc.",
+        "FOUNDED_BY",
+        "Marc Randolph"
+    ],
+    [
+        "Netflix, Inc.",
+        "FOUNDED_IN",
+        "1997"
+    ],
+    [
+        "Netflix, Inc.",
+        "HEADQUARTERED_IN",
+        "Los Gatos, California"
+    ],
+    [
+        "Netflix, Inc.",
+        "STARTED_AS",
+        "DVD-by-mail service"
+    ],
+    [
+        "Netflix, Inc.",
+        "PIVOTED_TO",
+        "streaming"
+    ],
+    [
+        "Netflix, Inc.",
+        "LAUNCHED",
+        "streaming service"
+    ],
+    [
+        "Netflix, Inc.",
+        "LAUNCHED_IN",
+        "2007"
+    ],
+    [
+        "Netflix, Inc.",
+        "PRODUCES",
+        "original content"
+    ],
+    [
+        "Netflix, Inc.",
+        "UNDER",
+        "Netflix Originals brand"
+    ],
+    [
+        "Netflix, Inc.",
+        "IS_ONE_OF_THE",
+        "world's largest entertainment services"
+    ],
+    [
+        "Netflix, Inc.",
+        "BY",
+        "subscribers"
+    ],
+    [
+        "Ted Sarandos",
+        "SERVES_AS",
+        "co-CEO of Netflix"
+    ],
+    [
+        "Greg Peters",
+        "SERVES_AS",
+        "co-CEO of Netflix"
+    ],
+    [
+        "Netflix, Inc.",
+        "PIONEERED",
+        "'binge-watching' model"
+    ],
+    [
+        "Netflix, Inc.",
+        "OPERATES_IN",
+        "over 190 countries worldwide"
+    ],
+    [
+        "Adobe Inc.",
+        "IS",
+        "American multinational computer software company"
+    ],
+    [
+        "Adobe Inc.",
+        "FOUNDED_BY",
+        "John Warnock"
+    ],
+    [
+        "Adobe Inc.",
+        "FOUNDED_BY",
+        "Charles Geschke"
+    ],
+    [
+        "Adobe Inc.",
+        "FOUNDED_IN",
+        "1982"
+    ],
+    [
+        "Adobe Inc.",
+        "HEADQUARTERED_IN",
+        "San Jose, California"
+    ],
+    [
+        "Adobe Inc.",
+        "CREATED",
+        "PostScript page description language"
+    ],
+    [
+        "Adobe Inc.",
+        "IS_FAMOUS_FOR",
+        "Photoshop"
+    ],
+    [
+        "Adobe Inc.",
+        "DEVELOPED",
+        "Portable Document Format (PDF)"
+    ],
+    [
+        "Adobe Inc.",
+        "DEVELOPED_IN",
+        "1993"
+    ],
+    [
+        "Adobe Inc.",
+        "HAS",
+        "Adobe Creative Cloud"
+    ],
+    [
+        "Adobe Creative Cloud",
+        "IS",
+        "subscription-based suite of design software"
+    ],
+    [
+        "Shantanu Narayen",
+        "HAS_POSITION",
+        "CEO"
+    ],
+    [
+        "Shantanu Narayen",
+        "HAS_BEEN_CEO_OF",
+        "Adobe Inc."
+    ],
+    [
+        "Shantanu Narayen",
+        "SINCE",
+        "2007"
+    ],
+    [
+        "Adobe Inc.",
+        "ACQUIRED",
+        "Figma"
+    ],
+    [
+        "Figma",
+        "ACQUISITION_STATUS",
+        "cancelled"
+    ],
+    [
+        "Adobe Inc.",
+        "IS_ESSENTIAL_FOR",
+        "graphic design"
+    ],
+    [
+        "Adobe Inc.",
+        "IS_ESSENTIAL_FOR",
+        "video editing"
+    ],
+    [
+        "Adobe Inc.",
+        "IS_ESSENTIAL_FOR",
+        "web development"
+    ],
+    [
+        "Oracle Corporation",
+        "IS",
+        "American multinational computer technology corporation"
+    ],
+    [
+        "Oracle Corporation",
+        "FOUNDED_BY",
+        "Larry Ellison"
+    ],
+    [
+        "Oracle Corporation",
+        "FOUNDED_BY",
+        "Bob Miner"
+    ],
+    [
+        "Oracle Corporation",
+        "FOUNDED_BY",
+        "Ed Oates"
+    ],
+    [
+        "Oracle Corporation",
+        "FOUNDED_IN",
+        "1977"
+    ],
+    [
+        "Oracle Corporation",
+        "HEADQUARTERED_IN",
+        "Austin, Texas"
+    ],
+    [
+        "Oracle Corporation",
+        "BEST_KNOWN_FOR",
+        "enterprise database software"
+    ],
+    [
+        "Oracle Corporation",
+        "ACQUIRED",
+        "Sun Microsystems"
+    ],
+    [
+        "Oracle Corporation",
+        "ACQUISITION_YEAR",
+        "2010"
+    ],
+    [
+        "Oracle Corporation",
+        "GAINED_CONTROL_OF",
+        "Java"
+    ],
+    [
+        "Oracle Cloud Infrastructure",
+        "IS",
+        "cloud computing offering"
+    ],
+    [
+        "Larry Ellison",
+        "SERVES_AS",
+        "Chairman"
+    ],
+    [
+        "Larry Ellison",
+        "SERVES_AS",
+        "Chief Technology Officer"
+    ],
+    [
+        "Safra Catz",
+        "HAS_BEEN_CEO_OF",
+        "Oracle Corporation"
+    ],
+    [
+        "Safra Catz",
+        "SINCE",
+        "2014"
+    ],
+    [
+        "Oracle Corporation",
+        "PROVIDES",
+        "enterprise resource planning (ERP) software"
+    ],
+    [
+        "Oracle Corporation",
+        "IS",
+        "major provider of hardware and software for business environments"
+    ],
+    [
+        "Salesforce, Inc.",
+        "IS",
+        "leading American cloud-based software company"
+    ],
+    [
+        "Salesforce, Inc.",
+        "FOUNDED_BY",
+        "Marc Benioff"
+    ],
+    [
+        "Salesforce, Inc.",
+        "FOUNDED_BY",
+        "Parker Harris"
+    ],
+    [
+        "Salesforce, Inc.",
+        "FOUNDED_IN",
+        "1999"
+    ],
+    [
+        "Salesforce, Inc.",
+        "HEADQUARTERED_IN",
+        "San Francisco, California"
+    ],
+    [
+        "Salesforce, Inc.",
+        "IS_A",
+        "pioneer in Software as a Service (SaaS)"
+    ],
+    [
+        "Salesforce, Inc.",
+        "HAS_PRODUCT",
+        "customer relationship management (CRM) platform"
+    ],
+    [
+        "Salesforce, Inc.",
+        "OWNS",
+        "Slack messaging platform"
+    ],
+    [
+        "Salesforce, Inc.",
+        "ACQUIRED",
+        "Slack messaging platform"
+    ],
+    [
+        "Salesforce, Inc.",
+        "ACQUIRED_IN",
+        "2021"
+    ],
+    [
+        "Salesforce, Inc.",
+        "ACQUIRED",
+        "data visualization tool Tableau"
+    ],
+    [
+        "Salesforce, Inc.",
+        "ACQUIRED_IN",
+        "2019"
+    ],
+    [
+        "Marc Benioff",
+        "IS",
+        "Chairman and CEO of Salesforce, Inc."
+    ],
+    [
+        "Salesforce, Inc.",
+        "HOSTS",
+        "annual Dreamforce conference"
+    ],
+    [
+        "Dreamforce conference",
+        "IS",
+        "one of the largest tech events"
+    ],
+    [
+        "Salesforce Tower",
+        "IS",
+        "landmark building in San Francisco's skyline"
+    ],
+    [
+        "Intel Corporation",
+        "IS",
+        "American multinational technology company"
+    ],
+    [
+        "Intel Corporation",
+        "FOUNDED_BY",
+        "Gordon Moore"
+    ],
+    [
+        "Intel Corporation",
+        "FOUNDED_BY",
+        "Robert Noyce"
+    ],
+    [
+        "Intel Corporation",
+        "FOUNDED_IN",
+        "1968"
+    ],
+    [
+        "Intel Corporation",
+        "HEADQUARTERED_IN",
+        "Santa Clara, California"
+    ],
+    [
+        "Intel Corporation",
+        "IS_FAMOUS_FOR",
+        "'x86' series of microprocessors"
+    ],
+    [
+        "Intel Corporation",
+        "IS_ONE_OF",
+        "world's largest semiconductor chip manufacturers"
+    ],
+    [
+        "Gordon Moore",
+        "FORMULATED",
+        "Moore's Law"
+    ],
+    [
+        "Gordon Moore",
+        "WAS_WORKING_AT",
+        "Intel Corporation"
+    ],
+    [
+        "Pat Gelsinger",
+        "IS",
+        "current CEO of Intel Corporation"
+    ],
+    [
+        "Pat Gelsinger",
+        "APPOINTED_IN",
+        "2021"
+    ],
+    [
+        "Intel Corporation",
+        "PROVIDES",
+        "processors for the majority of the world's personal computers"
+    ],
+    [
+        "Intel Corporation",
+        "IS_INVESTING_IN",
+        "foundry services"
+    ],
+    [
+        "Intel Corporation",
+        "MANUFACTURES",
+        "chips for others"
+    ],
+    [
+        "Intel Corporation",
+        "IS_MAJOR_PLAYER_IN",
+        "development of 5G hardware"
+    ],
+    [
+        "Intel Corporation",
+        "IS_MAJOR_PLAYER_IN",
+        "development of AI hardware"
+    ],
+    [
+        "IBM",
+        "IS",
+        "International Business Machines Corporation"
+    ],
+    [
+        "IBM",
+        "FOUNDED_BY",
+        "Charles Ranlett Flint"
+    ],
+    [
+        "IBM",
+        "FOUNDED_IN",
+        "1911"
+    ],
+    [
+        "IBM",
+        "HEADQUARTERED_IN",
+        "Armonk, New York"
+    ],
+    [
+        "IBM",
+        "NICKNAMED",
+        "'Big Blue'"
+    ],
+    [
+        "IBM",
+        "PIONEER_IN",
+        "early mainframe computing"
+    ],
+    [
+        "IBM",
+        "DEVELOPED",
+        "floppy disk"
+    ],
+    [
+        "IBM",
+        "DEVELOPED",
+        "hard disk drive"
+    ],
+    [
+        "IBM",
+        "PRODUCED",
+        "first IBM Personal Computer"
+    ],
+    [
+        "IBM Personal Computer",
+        "PRODUCED_IN",
+        "1981"
+    ],
+    [
+        "Arvind Krishna",
+        "HAS_POSITION",
+        "CEO of IBM"
+    ],
+    [
+        "Arvind Krishna",
+        "HAS_BEEN_SINCE",
+        "2020"
+    ],
+    [
+        "IBM",
+        "CURRENTLY_FOCUSED_ON",
+        "hybrid cloud"
+    ],
+    [
+        "IBM",
+        "CURRENTLY_FOCUSED_ON",
+        "artificial intelligence"
+    ],
+    [
+        "IBM",
+        "OWNS",
+        "Red Hat"
+    ],
+    [
+        "Red Hat",
+        "IS",
+        "leader in open-source software"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "IS_A",
+        "global networking technology conglomerate"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "FOUNDED_BY",
+        "Leonard Bosack"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "FOUNDED_BY",
+        "Sandy Lerner"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "FOUNDED_IN",
+        "1984"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "HEADQUARTERED_IN",
+        "San Jose, California"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "SPECIALIZES_IN",
+        "networking hardware"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "OFFERS",
+        "routers"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "OFFERS",
+        "switches"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "IS_A",
+        "major provider of cybersecurity software"
+    ],
+    [
+        "Chuck Robbins",
+        "HAS_POSITIION",
+        "CEO"
+    ],
+    [
+        "Chuck Robbins",
+        "SERVES_AS",
+        "CEO of Cisco Systems, Inc."
+    ],
+    [
+        "Chuck Robbins",
+        "HAS_SINCE",
+        "2015"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "DEVELOPED",
+        "Webex video conferencing platform"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "ACQUIRED",
+        "AppDynamics"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "IS_ESSENTIAL_FOR",
+        "building and maintaining internet infrastructure"
+    ],
+    [
+        "Cisco Systems, Inc.",
+        "OFFERS",
+        "certifications"
+    ],
+    [
+        "certifications",
+        "INCLUDE",
+        "CCNA"
+    ],
+    [
+        "certifications",
+        "INCLUDE",
+        "CCNP"
+    ],
+    [
+        "certifications",
+        "ARE",
+        "industry standards for networking"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "IS",
+        "leading mobility service provider"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "FOUNDED_BY",
+        "Travis Kalanick"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "FOUNDED_BY",
+        "Garrett Camp"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "FOUNDED_IN",
+        "2009"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "HEADQUARTERED_IN",
+        "San Francisco, California"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "PRIMARY_SERVICE",
+        "ride-hailing through its mobile app"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "EXPANDED_INTO",
+        "food delivery"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "HAS_PRODUCT",
+        "Uber Eats"
+    ],
+    [
+        "Dara Khosrowshahi",
+        "HAS_POSITION",
+        "CEO of Uber"
+    ],
+    [
+        "Dara Khosrowshahi",
+        "STARTED_POSITION",
+        "2017"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "WENT_PUBLIC_IN",
+        "2019"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "WENT_PUBLIC_ON",
+        "New York Stock Exchange"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "SOLD",
+        "self-driving car division"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "SOLD_TO",
+        "Aurora Innovation"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "PROVIDES",
+        "marketplace for the trucking industry"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "OPERATES_IN",
+        "over 70 countries"
+    ],
+    [
+        "Uber Technologies, Inc.",
+        "OPERATES_IN",
+        "10,000 cities"
+    ],
+    [
+        "Airbnb, Inc.",
+        "OPERATES",
+        "online marketplace for short-term homestays"
+    ],
+    [
+        "Airbnb, Inc.",
+        "FOUNDED_BY",
+        "Brian Chesky"
+    ],
+    [
+        "Airbnb, Inc.",
+        "FOUNDED_BY",
+        "Joe Gebbia"
+    ],
+    [
+        "Airbnb, Inc.",
+        "FOUNDED_BY",
+        "Nathan Blecharczyk"
+    ],
+    [
+        "Airbnb, Inc.",
+        "FOUNDED_IN",
+        "2008"
+    ],
+    [
+        "Airbnb, Inc.",
+        "HEADQUARTERED_IN",
+        "San Francisco, California"
+    ],
+    [
+        "Airbnb, Inc.",
+        "DOES_NOT_OWN",
+        "properties listed on its site"
+    ],
+    [
+        "Airbnb, Inc.",
+        "CHARGES",
+        "commission on each booking"
+    ],
+    [
+        "Brian Chesky",
+        "IS",
+        "co-founder of Airbnb"
+    ],
+    [
+        "Brian Chesky",
+        "IS",
+        "CEO of Airbnb"
+    ],
+    [
+        "Airbnb, Inc.",
+        "WENT_PUBLIC_IN",
+        "late 2020"
+    ],
+    [
+        "Airbnb, Inc.",
+        "DURING",
+        "COVID-19 pandemic"
+    ],
+    [
+        "Airbnb, Inc.",
+        "OFFERS",
+        "unique stays like treehouses"
+    ],
+    [
+        "Airbnb, Inc.",
+        "OFFERS",
+        "unique stays like castles"
+    ],
+    [
+        "Airbnb, Inc.",
+        "OFFERS",
+        "unique stays like yurts"
+    ],
+    [
+        "Airbnb, Inc.",
+        "ALLOWS",
+        "hosts to offer local activities to guests"
+    ],
+    [
+        "Airbnb, Inc.",
+        "IS",
+        "key player in the sharing economy"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "IS_A",
+        "leading audio streaming provider"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "FOUNDED_BY",
+        "Daniel Ek"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "FOUNDED_BY",
+        "Martin Lorentzon"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "FOUNDED_IN",
+        "2006"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "HEADQUARTERED_IN",
+        "Stockholm, Sweden"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "PROVIDES_ACCESS_TO",
+        "millions of songs and podcasts"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "OFFERS",
+        "free ad-supported tier"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "OFFERS",
+        "paid premium tier"
+    ],
+    [
+        "Daniel Ek",
+        "SERVES_AS",
+        "CEO of Spotify Technology S.A."
+    ],
+    [
+        "Spotify Technology S.A.",
+        "WENT_PUBLIC_IN",
+        "2018"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "WENT_PUBLIC_THROUGH",
+        "direct listing"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "IS_A",
+        "major investor in podcasting"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "IS_A",
+        "major investor in audiobooks"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "PROVIDES",
+        "personalized playlists"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "PROVIDES",
+        "Discover Weekly"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "IS_AVAILABLE_ON",
+        "smartphones"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "IS_AVAILABLE_ON",
+        "computers"
+    ],
+    [
+        "Spotify Technology S.A.",
+        "IS_AVAILABLE_ON",
+        "smart speakers"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "PROVIDES",
+        "videotelephony services"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "FOUNDED_BY",
+        "Eric Yuan"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "FOUNDED_IN",
+        "2011"
+    ],
+    [
+        "Eric Yuan",
+        "FORMER_EMPLOYEE_OF",
+        "Cisco"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "HEADQUARTERED_IN",
+        "San Jose, California"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "BECAME_HOUSEHOLD_NAME_DURING",
+        "COVID-19 pandemic"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "PRIMARY_PRODUCT",
+        "Zoom Meetings platform"
+    ],
+    [
+        "Eric Yuan",
+        "HAS_BEEN_CEO_OF",
+        "Zoom Video Communications, Inc."
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "OFFERS",
+        "screen sharing"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "OFFERS",
+        "recording"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "OFFERS",
+        "breakout rooms"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "EXPANDED_PRODUCT_LINE_WITH",
+        "Zoom Phone"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "EXPANDED_PRODUCT_LINE_WITH",
+        "Zoom Rooms"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "KNOWN_FOR",
+        "ease of use"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "KNOWN_FOR",
+        "ability to handle large meetings"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "WENT_PUBLIC_IN",
+        "2019"
+    ],
+    [
+        "Zoom Video Communications, Inc.",
+        "WENT_PUBLIC_ON",
+        "NASDAQ"
+    ],
+    [
+        "Slack",
+        "IS_A",
+        "cloud-based team communication platform"
+    ],
+    [
+        "Slack",
+        "FOUNDED_IN",
+        "2009"
+    ],
+    [
+        "Slack",
+        "FOUNDED_BY",
+        "Stewart Butterfield"
+    ],
+    [
+        "Slack",
+        "FOUNDED_BY",
+        "others"
+    ],
+    [
+        "Slack",
+        "HEADQUARTERED_IN",
+        "San Francisco, California"
+    ],
+    [
+        "Slack",
+        "DEVELOPED_AS",
+        "an internal tool for a gaming company"
+    ],
+    [
+        "Slack",
+        "USES",
+        "channels to organize conversations by topic"
+    ],
+    [
+        "Slack",
+        "ACQUIRED_BY",
+        "Salesforce"
+    ],
+    [
+        "Slack",
+        "ACQUISITION_YEAR",
+        "2021"
+    ],
+    [
+        "Slack",
+        "ACQUISITION_VALUE",
+        "$27.7 billion"
+    ],
+    [
+        "Slack",
+        "INTEGRATES_WITH",
+        "hundreds of third-party apps like Google Drive"
+    ],
+    [
+        "Slack",
+        "PROVIDES",
+        "quick audio and video communication"
+    ],
+    [
+        "Slack Huddles",
+        "PROVIDES",
+        "quick audio and video communication"
+    ],
+    [
+        "Stewart Butterfield",
+        "SERVED_AS",
+        "CEO"
+    ],
+    [
+        "Stewart Butterfield",
+        "SERVED_UNTIL",
+        "2022"
+    ],
+    [
+        "Slack",
+        "IS_A_MAJOR_COMPETITOR_TO",
+        "Microsoft Teams"
+    ],
+    [
+        "Stripe, Inc.",
+        "IS_A",
+        "financial services and software company"
+    ],
+    [
+        "Stripe, Inc.",
+        "FOUNDED_BY",
+        "Patrick Collison"
+    ],
+    [
+        "Stripe, Inc.",
+        "FOUNDED_BY",
+        "John Collison"
+    ],
+    [
+        "Stripe, Inc.",
+        "FOUNDED_IN",
+        "2010"
+    ],
+    [
+        "Stripe, Inc.",
+        "HEADQUARTERED_IN",
+        "San Francisco"
+    ],
+    [
+        "Stripe, Inc.",
+        "HEADQUARTERED_IN",
+        "Dublin"
+    ],
+    [
+        "Stripe, Inc.",
+        "PROVIDES",
+        "payment processing software"
+    ],
+    [
+        "payment processing software",
+        "FOR",
+        "e-commerce websites"
+    ],
+    [
+        "Stripe, Inc.",
+        "IS_ONE_OF",
+        "the world's most valuable private technology companies"
+    ],
+    [
+        "Stripe Atlas",
+        "HELPS",
+        "entrepreneurs"
+    ],
+    [
+        "entrepreneurs",
+        "EASILY_START_AND_INCORPORATE",
+        "businesses"
+    ],
+    [
+        "Patrick Collison",
+        "IS",
+        "CEO"
+    ],
+    [
+        "John Collison",
+        "IS",
+        "President"
+    ],
+    [
+        "Stripe, Inc.",
+        "HANDLES",
+        "billions of dollars in transactions annually"
+    ],
+    [
+        "Stripe's APIs",
+        "ARE",
+        "developer-friendly"
+    ],
+    [
+        "Stripe's APIs",
+        "ARE",
+        "easy to integrate"
+    ],
+    [
+        "Stripe, Inc.",
+        "IS_EXPANDING_INTO",
+        "banking services"
+    ],
+    [
+        "Stripe, Inc.",
+        "IS_EXPANDING_INTO",
+        "corporate cards"
+    ]
+]
